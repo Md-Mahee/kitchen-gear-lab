@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KitchenGearLab – site script (no libraries, loaded with "defer")
+   KitchenGadgetora – site script (no libraries, loaded with "defer")
 
    Everything here is optional behaviour: the pages already work as plain
    HTML. Each block only runs if its elements exist on the page.
@@ -254,7 +254,7 @@
       if (!endpoint) {
         const recipient = form.dataset.email;
         if (!recipient) return showStatus("err", "Please use the email address on this page.");
-        const subject = encodeURIComponent("KitchenGearLab reader message");
+        const subject = encodeURIComponent("KitchenGadgetora reader message");
         const body = encodeURIComponent("Name: " + form.elements.name.value + "\nEmail: " + form.elements.email.value + "\n\n" + form.elements.message.value);
         location.href = "mailto:" + recipient + "?subject=" + subject + "&body=" + body;
         return showStatus("ok", "Your email draft is ready. Send it from your email app to complete your message.");

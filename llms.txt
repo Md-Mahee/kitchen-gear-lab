@@ -1,0 +1,23 @@
+# KitchenGadgetora
+
+> Research-based buying guides to kitchen gadgets, tools, appliances and storage for home cooks. Guides do not claim hands-on testing unless stated.
+
+## Categories
+
+- [Kitchen Appliances](https://kitchengadgetora.com/kitchen-appliances)
+- [Food Prep Tools](https://kitchengadgetora.com/food-prep-tools)
+- [Cooking & Baking Tools](https://kitchengadgetora.com/cooking-baking-tools)
+- [Kitchen Storage & Organization](https://kitchengadgetora.com/kitchen-storage-organization)
+
+## Guides
+
+- [How to Choose an Air Fryer for Your Kitchen](https://kitchengadgetora.com/kitchen-appliances/how-to-choose-an-air-fryer): Compare air fryer styles, usable capacity, controls, cleanup and counter space to choose the right appliance for your cooking routine.
+- [Essential Food Prep Tools for Everyday Cooking](https://kitchengadgetora.com/food-prep-tools/essential-food-prep-tools): Build a practical set of food preparation gadgets, from cutting boards and knives to scales, peelers and vegetable choppers.
+- [How to Choose Cooking Utensils for Your Cookware](https://kitchengadgetora.com/cooking-baking-tools/how-to-choose-cooking-utensils): Learn how to select silicone, wood and stainless steel utensils by cookware compatibility, handling, cleaning and everyday cooking tasks.
+- [How to Choose Food Storage Containers for Your Kitchen](https://kitchengadgetora.com/kitchen-storage-organization/how-to-choose-food-storage-containers): Compare container shapes, materials, lid designs and storage requirements for pantry organization and leftovers.
+
+## About
+
+- [About](https://kitchengadgetora.com/about-us)
+- [Editorial policy](https://kitchengadgetora.com/editorial-policy)
+- [Contact](https://kitchengadgetora.com/contact-us)

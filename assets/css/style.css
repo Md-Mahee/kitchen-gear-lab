@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KitchenGearLab – stylesheet
+   KitchenGadgetora – stylesheet
 
    One file, no dependencies. Read it top to bottom:
      1. Font          6. Home hero            11. Pages (about, author, legal)
@@ -622,7 +622,7 @@ button { cursor: pointer; }
   .prose { color: #000; }
 }
 
-/* KitchenGearLab editorial refinements */
+/* KitchenGadgetora editorial refinements */
 :root { --ink: #29231e; --ink-2: #463d35; --ink-3: #72685f; --line: #e7ded5; }
 .header-inner { gap: 18px; }
 .nav ul { gap: 20px; }
@@ -655,3 +655,10 @@ button { cursor: pointer; }
 .home-articles .article-link { margin-top:14px; }
 .home-articles .card-excerpt { color:var(--ink-3); font-size:.94rem; }
 @media(max-width:1080px) { .nav ul{gap:0;} .nav a:not(.btn){font-size:1rem;} .nav .btn{width:100%;} }
+
+/* very narrow phones: keep the longer wordmark inside the header */
+@media (max-width: 359px) {
+  .header-inner .brand { font-size: 1.2rem; gap: 6px; }
+  .header-inner .brand img { width: 22px; height: 22px; }
+  .icon-btn { width: 36px; height: 36px; }
+}
